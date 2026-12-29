@@ -412,6 +412,7 @@ main.essay-list h1 {
 table {
     border-collapse: collapse;
     width: 100%;
+    margin-bottom: 2rem;
 }
 
 th,
